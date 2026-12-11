@@ -6,4 +6,5 @@ Deploy: import this repo in Vercel, framework preset "Other", no build command, 
 
 ## Notes
 
-- On the live site only the home page worked; /contact/, /fotos/, /de-algarve/ and /de-bb/ returned 404 at the time of download, so they are not included.
+- On the live site /contact/, /fotos/, /de-algarve/ and /de-bb/ returned 404 (broken permalinks); they were rendered straight from WordPress and added here.
+- The reservation form on /contact/ (WPForms) will not send anything as static HTML. Replace it with a form service (e.g. Formspree) or a mailto link.
